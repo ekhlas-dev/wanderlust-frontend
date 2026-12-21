@@ -1,4 +1,32 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# AGENTS.md — practice-wander-project
+
+## Quickstart
+
+| Action | Command |
+|---|---|
+| Install deps | `npm install` |
+| Start dev server | `npm run dev` (Turbopack, http://localhost:3000) |
+| Build | `npm run build` |
+| Lint | `npm run lint` |
+
+## Project structure
+
+- **App router**: `src/app/` — page `page.js`, root layout `layout.js`
+- **Components**: `src/components/ui/` — shadcn-ui primitives; aliases `@/components`, `@/lib`, `@/ui`, `@/hooks` (from `components.json`)
+- **Utils**: `src/lib/utils.js` — re-exports `cn` from `class-variance-authority`
+- **Styles**: `src/app/globals.css` — Tailwind + tw-animate-css + shadcn base
+
+## Key conventions
+
+- **Tailwind**: Config in `components.json` (`baseColor: "neutral"`, css variables enabled). `@import "tailwindcss"` at top of `globals.css`.
+- **Font**: `Geist`/`Geist_Mono` via `next/font` — auto-optimized, classes `geistSans`/`geistMono` applied on `<html>`.
+- **`cn` utility**: imported from `class-variance-authority`; used for conditional class merging. See `src/lib/utils.js`.
+- **ESLint**: global ignores `.next/`, `out/`, `build/`, `next-env.d.ts` (from `eslint.config.mjs`).
+- **Git**: repo already initialized (`.git/` exists). Run `git add .` + `git commit -m "message"`.
+
+## What to avoid
+
+- Do **not** remove the `<!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
 

@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /myBookings
+Disallow: /my-bookingDetails/
+Disallow: /profile
+Disallow: /addTravelPackageForm
+
+Sitemap: https://wanderlast-fontend.vercel.app/sitemap.xml
